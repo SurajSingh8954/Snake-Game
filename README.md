@@ -40,26 +40,6 @@ Snake-Game/
 
 ## 🚀 Getting Started
 
-Follow these steps to run the project locally.
-
-### 1. Clone the repository
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
-
-### 2. Navigate to the project folder
-
-```bash
-cd Snake-Game
-```
-
-### 3. Run the game
-
-Open `index.html` in your web browser.
-
-You can also use the Live Server extension in Visual Studio Code.
-
 ## 🕹️ How to Play
 
 1. Open the game in your browser.
@@ -90,14 +70,6 @@ Through this project, I practised:
 - Browser data persistence using `localStorage()`.
 - Organizing code into reusable functions.
 
-## 🔮 Future Improvements
-
-- Add sound effects and background music.
-- Add difficulty levels (Easy, Medium, Hard).
-- Add a pause and resume feature.
-- Add mobile touch controls.
-- Improve the user interface and animations.
-- Add a leaderboard system.
 
 ## 👨‍💻 Developer
 
